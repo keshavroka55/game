@@ -1,0 +1,1544 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is the capital of Australia?",
+            "options": [
+                "Sydney",
+                "Melbourne",
+                "Canberra",
+                "Perth"
+            ],
+            "correctAnswer": "Canberra",
+            "explanation": "Canberra is the capital city of Australia, chosen as a compromise between Sydney and Melbourne."
+        },
+        {
+            "id": 2,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "Which is the largest ocean on Earth?",
+            "options": [
+                "Atlantic",
+                "Indian",
+                "Arctic",
+                "Pacific"
+            ],
+            "correctAnswer": "Pacific",
+            "explanation": "The Pacific Ocean covers about one-third of Earth's surface."
+        },
+        {
+            "id": 3,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "How many continents are there?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "correctAnswer": "7",
+            "explanation": "Asia, Africa, North America, South America, Antarctica, Europe, Australia."
+        },
+        {
+            "id": 4,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is the currency of Japan?",
+            "options": [
+                "Won",
+                "Yuan",
+                "Yen",
+                "Ringgit"
+            ],
+            "correctAnswer": "Yen",
+            "explanation": "The Japanese yen is Japan's official currency."
+        },
+        {
+            "id": 5,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is the fastest land animal?",
+            "options": [
+                "Lion",
+                "Cheetah",
+                "Horse",
+                "Greyhound"
+            ],
+            "correctAnswer": "Cheetah",
+            "explanation": "Cheetahs can reach up to 70 mph (112 km/h)."
+        },
+        {
+            "id": 6,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "Which is the largest planet in our solar system?",
+            "options": [
+                "Saturn",
+                "Neptune",
+                "Jupiter",
+                "Uranus"
+            ],
+            "correctAnswer": "Jupiter",
+            "explanation": "Jupiter is more than twice as massive as all other planets combined."
+        },
+        {
+            "id": 7,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "How many sides does a hexagon have?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "correctAnswer": "6",
+            "explanation": "A hexagon has six sides and six angles."
+        },
+        {
+            "id": 8,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "How many colours are in a rainbow?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "correctAnswer": "7",
+            "explanation": "Red, orange, yellow, green, blue, indigo, violet."
+        },
+        {
+            "id": 9,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "Who wrote the Harry Potter series?",
+            "options": [
+                "J.R.R. Tolkien",
+                "J.K. Rowling",
+                "Roald Dahl",
+                "C.S. Lewis"
+            ],
+            "correctAnswer": "J.K. Rowling",
+            "explanation": "J.K. Rowling published the first book in 1997."
+        },
+        {
+            "id": 10,
+            "category": "General Knowledge",
+            "difficulty": "Easy",
+            "question": "Which is the largest country by land area?",
+            "options": [
+                "Canada",
+                "China",
+                "USA",
+                "Russia"
+            ],
+            "correctAnswer": "Russia",
+            "explanation": "Russia spans about 11 time zones."
+        },
+        {
+            "id": 11,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "What is the chemical symbol for gold?",
+            "options": [
+                "Go",
+                "Ag",
+                "Au",
+                "Gd"
+            ],
+            "correctAnswer": "Au",
+            "explanation": "Au comes from the Latin word 'aurum'."
+        },
+        {
+            "id": 12,
+            "category": "Science and Technology",
+            "difficulty": "Medium",
+            "question": "Approximately what is the speed of light in vacuum?",
+            "options": [
+                "3×10^5 m/s",
+                "3×10^6 m/s",
+                "3×10^7 m/s",
+                "3×10^8 m/s"
+            ],
+            "correctAnswer": "3×10^8 m/s",
+            "explanation": "About 299,792,458 m/s."
+        },
+        {
+            "id": 13,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "Which gas do plants absorb from the atmosphere?",
+            "options": [
+                "Oxygen",
+                "Nitrogen",
+                "Carbon dioxide",
+                "Hydrogen"
+            ],
+            "correctAnswer": "Carbon dioxide",
+            "explanation": "Plants use CO₂ during photosynthesis."
+        },
+        {
+            "id": 14,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "What is the longest bone in the human body?",
+            "options": [
+                "Tibia",
+                "Femur",
+                "Humerus",
+                "Fibula"
+            ],
+            "correctAnswer": "Femur",
+            "explanation": "The femur is the thigh bone."
+        },
+        {
+            "id": 15,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "H2O is the chemical formula for what?",
+            "options": [
+                "Salt",
+                "Water",
+                "Oxygen",
+                "Hydrogen peroxide"
+            ],
+            "correctAnswer": "Water",
+            "explanation": "Two hydrogen atoms and one oxygen atom."
+        },
+        {
+            "id": 16,
+            "category": "Science and Technology",
+            "difficulty": "Medium",
+            "question": "Which law of motion states 'an object at rest stays at rest'?",
+            "options": [
+                "Second law",
+                "Third law",
+                "First law",
+                "Fourth law"
+            ],
+            "correctAnswer": "First law",
+            "explanation": "Newton's First Law is also called the Law of Inertia."
+        },
+        {
+            "id": 17,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "Which organ pumps blood around the body?",
+            "options": [
+                "Lungs",
+                "Liver",
+                "Heart",
+                "Kidney"
+            ],
+            "correctAnswer": "Heart",
+            "explanation": "The heart beats ~100,000 times per day."
+        },
+        {
+            "id": 18,
+            "category": "Science and Technology",
+            "difficulty": "Medium",
+            "question": "What is the atomic number of carbon?",
+            "options": [
+                "4",
+                "6",
+                "8",
+                "12"
+            ],
+            "correctAnswer": "6",
+            "explanation": "Carbon has 6 protons in its nucleus."
+        },
+        {
+            "id": 19,
+            "category": "Science and Technology",
+            "difficulty": "Easy",
+            "question": "Which planet is closest to the sun?",
+            "options": [
+                "Venus",
+                "Earth",
+                "Mercury",
+                "Mars"
+            ],
+            "correctAnswer": "Mercury",
+            "explanation": "Mercury orbits closest to the Sun."
+        },
+        {
+            "id": 20,
+            "category": "Science and Technology",
+            "difficulty": "Medium",
+            "question": "What does DNA stand for?",
+            "options": [
+                "Deoxyribonucleic acid",
+                "Diribonucleic acid",
+                "Dynamic nitric acid",
+                "Dextrose nucleic acid"
+            ],
+            "correctAnswer": "Deoxyribonucleic acid",
+            "explanation": "DNA carries genetic instructions for life."
+        },
+        {
+            "id": 21,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "In which year did World War II end?",
+            "options": [
+                "1939",
+                "1942",
+                "1945",
+                "1948"
+            ],
+            "correctAnswer": "1945",
+            "explanation": "WWII ended in 1945 with the surrender of Germany and Japan."
+        },
+        {
+            "id": 22,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "Who was the first President of the USA?",
+            "options": [
+                "Thomas Jefferson",
+                "Abraham Lincoln",
+                "George Washington",
+                "John Adams"
+            ],
+            "correctAnswer": "George Washington",
+            "explanation": "Washington served 1789–1797."
+        },
+        {
+            "id": 23,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "In what year did the Titanic sink?",
+            "options": [
+                "1905",
+                "1912",
+                "1920",
+                "1930"
+            ],
+            "correctAnswer": "1912",
+            "explanation": "The Titanic sank on April 15, 1912."
+        },
+        {
+            "id": 24,
+            "category": "History",
+            "difficulty": "Medium",
+            "question": "The Great Wall of China was mainly built to…",
+            "options": [
+                "Promote trade",
+                "Defend against invasions",
+                "Mark a border",
+                "Serve as a road"
+            ],
+            "correctAnswer": "Defend against invasions",
+            "explanation": "It was built to protect Chinese states from northern nomads."
+        },
+        {
+            "id": 25,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "Who is credited with discovering America in 1492?",
+            "options": [
+                "Vasco da Gama",
+                "Christopher Columbus",
+                "Ferdinand Magellan",
+                "Marco Polo"
+            ],
+            "correctAnswer": "Christopher Columbus",
+            "explanation": "Columbus reached the Caribbean in 1492."
+        },
+        {
+            "id": 26,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "Which of these is an ancient wonder of the world?",
+            "options": [
+                "Eiffel Tower",
+                "Colosseum",
+                "Great Pyramid of Giza",
+                "Statue of Liberty"
+            ],
+            "correctAnswer": "Great Pyramid of Giza",
+            "explanation": "The only ancient wonder still standing."
+        },
+        {
+            "id": 27,
+            "category": "History",
+            "difficulty": "Medium",
+            "question": "In which year did the Berlin Wall fall?",
+            "options": [
+                "1985",
+                "1989",
+                "1991",
+                "1993"
+            ],
+            "correctAnswer": "1989",
+            "explanation": "The wall fell on November 9, 1989."
+        },
+        {
+            "id": 28,
+            "category": "History",
+            "difficulty": "Easy",
+            "question": "Who was the first man to walk on the Moon?",
+            "options": [
+                "Yuri Gagarin",
+                "Buzz Aldrin",
+                "Neil Armstrong",
+                "Michael Collins"
+            ],
+            "correctAnswer": "Neil Armstrong",
+            "explanation": "Armstrong stepped onto the Moon on July 20, 1969."
+        },
+        {
+            "id": 29,
+            "category": "History",
+            "difficulty": "Medium",
+            "question": "In which year did the French Revolution begin?",
+            "options": [
+                "1776",
+                "1789",
+                "1804",
+                "1815"
+            ],
+            "correctAnswer": "1789",
+            "explanation": "The storming of the Bastille was July 14, 1789."
+        },
+        {
+            "id": 30,
+            "category": "History",
+            "difficulty": "Hard",
+            "question": "Which was the first known civilization?",
+            "options": [
+                "Egypt",
+                "Sumer",
+                "Indus Valley",
+                "China"
+            ],
+            "correctAnswer": "Sumer",
+            "explanation": "Sumer in Mesopotamia emerged around 4500 BCE."
+        },
+        {
+            "id": 31,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "Which is the longest river in the world?",
+            "options": [
+                "Amazon",
+                "Nile",
+                "Yangtze",
+                "Mississippi"
+            ],
+            "correctAnswer": "Nile",
+            "explanation": "The Nile is about 6,650 km long."
+        },
+        {
+            "id": 32,
+            "category": "Geography",
+            "difficulty": "Medium",
+            "question": "Which is the largest hot desert in the world?",
+            "options": [
+                "Gobi",
+                "Sahara",
+                "Kalahari",
+                "Thar"
+            ],
+            "correctAnswer": "Sahara",
+            "explanation": "The Sahara covers most of North Africa."
+        },
+        {
+            "id": 33,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "Which country has the largest population (2023)?",
+            "options": [
+                "China",
+                "India",
+                "USA",
+                "Indonesia"
+            ],
+            "correctAnswer": "India",
+            "explanation": "India surpassed China in 2023."
+        },
+        {
+            "id": 34,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "What is the capital of France?",
+            "options": [
+                "Lyon",
+                "Marseille",
+                "Paris",
+                "Nice"
+            ],
+            "correctAnswer": "Paris",
+            "explanation": "Paris is France's capital and largest city."
+        },
+        {
+            "id": 35,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "What is the smallest country in the world?",
+            "options": [
+                "Monaco",
+                "Vatican City",
+                "San Marino",
+                "Liechtenstein"
+            ],
+            "correctAnswer": "Vatican City",
+            "explanation": "Vatican City is about 0.49 km²."
+        },
+        {
+            "id": 36,
+            "category": "Geography",
+            "difficulty": "Medium",
+            "question": "Which continent has the most countries?",
+            "options": [
+                "Asia",
+                "Europe",
+                "Africa",
+                "South America"
+            ],
+            "correctAnswer": "Africa",
+            "explanation": "Africa has 54 recognised countries."
+        },
+        {
+            "id": 37,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "Which is the highest mountain in the world?",
+            "options": [
+                "K2",
+                "Everest",
+                "Kangchenjunga",
+                "Makalu"
+            ],
+            "correctAnswer": "Everest",
+            "explanation": "Everest is 8,848.86 m tall."
+        },
+        {
+            "id": 38,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "Which country is shaped like a boot?",
+            "options": [
+                "Spain",
+                "Greece",
+                "Italy",
+                "Portugal"
+            ],
+            "correctAnswer": "Italy",
+            "explanation": "Italy's 'boot' shape is iconic."
+        },
+        {
+            "id": 39,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "What is the capital of Nepal?",
+            "options": [
+                "Pokhara",
+                "Kathmandu",
+                "Lalitpur",
+                "Biratnagar"
+            ],
+            "correctAnswer": "Kathmandu",
+            "explanation": "Kathmandu is Nepal's capital and largest city."
+        },
+        {
+            "id": 40,
+            "category": "Geography",
+            "difficulty": "Easy",
+            "question": "The Great Barrier Reef is in which country?",
+            "options": [
+                "Brazil",
+                "Australia",
+                "Indonesia",
+                "Philippines"
+            ],
+            "correctAnswer": "Australia",
+            "explanation": "It's off the coast of Queensland, Australia."
+        },
+        {
+            "id": 41,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "How many players are in a cricket team on the field?",
+            "options": [
+                "9",
+                "10",
+                "11",
+                "12"
+            ],
+            "correctAnswer": "11",
+            "explanation": "Each side has 11 players on the field."
+        },
+        {
+            "id": 42,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "What is the Olympic motto?",
+            "options": [
+                "Faster, Higher, Stronger",
+                "Win or Die",
+                "Play with Honour",
+                "One World, One Dream"
+            ],
+            "correctAnswer": "Faster, Higher, Stronger",
+            "explanation": "'Citius, Altius, Fortius' in Latin."
+        },
+        {
+            "id": 43,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "How often is the FIFA World Cup held?",
+            "options": [
+                "Every 2 years",
+                "Every 3 years",
+                "Every 4 years",
+                "Every 5 years"
+            ],
+            "correctAnswer": "Every 4 years",
+            "explanation": "First held in 1930, then every four years."
+        },
+        {
+            "id": 44,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "How many Grand Slam tennis tournaments happen per year?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "correctAnswer": "4",
+            "explanation": "Australian, French, Wimbledon, US Open."
+        },
+        {
+            "id": 45,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "Which sport uses a shuttlecock?",
+            "options": [
+                "Tennis",
+                "Badminton",
+                "Squash",
+                "Table tennis"
+            ],
+            "correctAnswer": "Badminton",
+            "explanation": "A shuttlecock is unique to badminton."
+        },
+        {
+            "id": 46,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "How many players per soccer team are on the field?",
+            "options": [
+                "9",
+                "10",
+                "11",
+                "12"
+            ],
+            "correctAnswer": "11",
+            "explanation": "Each team has 11 players including the goalkeeper."
+        },
+        {
+            "id": 47,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "Michael Jordan is famous for which sport?",
+            "options": [
+                "Baseball",
+                "Basketball",
+                "American football",
+                "Boxing"
+            ],
+            "correctAnswer": "Basketball",
+            "explanation": "Jordan won 6 NBA championships with the Bulls."
+        },
+        {
+            "id": 48,
+            "category": "Sports",
+            "difficulty": "Easy",
+            "question": "Where did the ancient Olympics originate?",
+            "options": [
+                "Rome",
+                "Greece",
+                "Egypt",
+                "Persia"
+            ],
+            "correctAnswer": "Greece",
+            "explanation": "The first Games were held at Olympia in 776 BCE."
+        },
+        {
+            "id": 49,
+            "category": "Sports",
+            "difficulty": "Medium",
+            "question": "Which country won the 2011 Cricket World Cup?",
+            "options": [
+                "Australia",
+                "Sri Lanka",
+                "India",
+                "Pakistan"
+            ],
+            "correctAnswer": "India",
+            "explanation": "India beat Sri Lanka in the final at Mumbai."
+        },
+        {
+            "id": 50,
+            "category": "Sports",
+            "difficulty": "Medium",
+            "question": "What is the national sport of Japan?",
+            "options": [
+                "Judo",
+                "Karate",
+                "Sumo",
+                "Kendo"
+            ],
+            "correctAnswer": "Sumo",
+            "explanation": "Sumo wrestling is Japan's traditional national sport."
+        },
+        {
+            "id": 51,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "What does CPU stand for?",
+            "options": [
+                "Central Processing Unit",
+                "Core Power Unit",
+                "Central Program Utility",
+                "Computer Personal Unit"
+            ],
+            "correctAnswer": "Central Processing Unit",
+            "explanation": "The CPU is the 'brain' of a computer."
+        },
+        {
+            "id": 52,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "Which two digits does binary use?",
+            "options": [
+                "0 and 9",
+                "0 and 1",
+                "1 and 2",
+                "1 and 9"
+            ],
+            "correctAnswer": "0 and 1",
+            "explanation": "Binary is base-2, using only 0 and 1."
+        },
+        {
+            "id": 53,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "What does HTML stand for?",
+            "options": [
+                "HyperText Markup Language",
+                "High Tech Machine Language",
+                "HyperTool Multi Language",
+                "Home Tool Markup Language"
+            ],
+            "correctAnswer": "HyperText Markup Language",
+            "explanation": "HTML structures web pages."
+        },
+        {
+            "id": 54,
+            "category": "Computer Science",
+            "difficulty": "Hard",
+            "question": "Which was the first high-level programming language?",
+            "options": [
+                "FORTRAN",
+                "COBOL",
+                "Lisp",
+                "C"
+            ],
+            "correctAnswer": "FORTRAN",
+            "explanation": "FORTRAN was released in 1957."
+        },
+        {
+            "id": 55,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "Who co-founded Microsoft?",
+            "options": [
+                "Steve Jobs",
+                "Bill Gates",
+                "Mark Zuckerberg",
+                "Jeff Bezos"
+            ],
+            "correctAnswer": "Bill Gates",
+            "explanation": "Gates co-founded Microsoft with Paul Allen."
+        },
+        {
+            "id": 56,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "What does RAM stand for?",
+            "options": [
+                "Random Access Memory",
+                "Rapid Access Module",
+                "Read Address Memory",
+                "Run Application Memory"
+            ],
+            "correctAnswer": "Random Access Memory",
+            "explanation": "RAM is volatile working memory."
+        },
+        {
+            "id": 57,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "What does WWW stand for?",
+            "options": [
+                "World Wide Web",
+                "Wide Web World",
+                "Web World Wide",
+                "World Web Wire"
+            ],
+            "correctAnswer": "World Wide Web",
+            "explanation": "Invented by Tim Berners-Lee in 1989."
+        },
+        {
+            "id": 58,
+            "category": "Computer Science",
+            "difficulty": "Medium",
+            "question": "Who created the Python programming language?",
+            "options": [
+                "Guido van Rossum",
+                "James Gosling",
+                "Bjarne Stroustrup",
+                "Dennis Ritchie"
+            ],
+            "correctAnswer": "Guido van Rossum",
+            "explanation": "Python was first released in 1991."
+        },
+        {
+            "id": 59,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "1 byte equals how many bits?",
+            "options": [
+                "4",
+                "8",
+                "16",
+                "32"
+            ],
+            "correctAnswer": "8",
+            "explanation": "1 byte = 8 bits."
+        },
+        {
+            "id": 60,
+            "category": "Computer Science",
+            "difficulty": "Easy",
+            "question": "Who co-founded Apple?",
+            "options": [
+                "Steve Jobs and Steve Wozniak",
+                "Bill Gates and Paul Allen",
+                "Larry Page and Sergey Brin",
+                "Mark Zuckerberg and Eduardo Saverin"
+            ],
+            "correctAnswer": "Steve Jobs and Steve Wozniak",
+            "explanation": "They founded Apple in 1976."
+        },
+        {
+            "id": 61,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "In which year was the United Nations founded?",
+            "options": [
+                "1919",
+                "1939",
+                "1945",
+                "1950"
+            ],
+            "correctAnswer": "1945",
+            "explanation": "The UN was founded on October 24, 1945."
+        },
+        {
+            "id": 62,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "How many member states are in the UN?",
+            "options": [
+                "190",
+                "191",
+                "193",
+                "195"
+            ],
+            "correctAnswer": "193",
+            "explanation": "There are 193 UN member states."
+        },
+        {
+            "id": 63,
+            "category": "World Affairs",
+            "difficulty": "Easy",
+            "question": "Where is the UN headquarters?",
+            "options": [
+                "Geneva",
+                "Paris",
+                "New York",
+                "Vienna"
+            ],
+            "correctAnswer": "New York",
+            "explanation": "UN HQ is in Manhattan, New York."
+        },
+        {
+            "id": 64,
+            "category": "World Affairs",
+            "difficulty": "Easy",
+            "question": "What is the currency used by most of the EU?",
+            "options": [
+                "Pound",
+                "Euro",
+                "Franc",
+                "Mark"
+            ],
+            "correctAnswer": "Euro",
+            "explanation": "The euro is used by 20 EU member states."
+        },
+        {
+            "id": 65,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "What does NATO stand for?",
+            "options": [
+                "North Atlantic Treaty Organization",
+                "Northern Alliance Treaty Organisation",
+                "North American Trade Office",
+                "National Alliance of Treaty Operators"
+            ],
+            "correctAnswer": "North Atlantic Treaty Organization",
+            "explanation": "Founded in 1949 for collective defence."
+        },
+        {
+            "id": 66,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "What does G20 stand for?",
+            "options": [
+                "Group of Twenty",
+                "Global 20 Nations",
+                "Group of Twenty Economies",
+                "Governments of 20"
+            ],
+            "correctAnswer": "Group of Twenty",
+            "explanation": "G20 is a forum of 19 countries and the EU."
+        },
+        {
+            "id": 67,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "Who is the UN Secretary-General from 2017?",
+            "options": [
+                "Ban Ki-moon",
+                "António Guterres",
+                "Kofi Annan",
+                "Boutros Boutros-Ghali"
+            ],
+            "correctAnswer": "António Guterres",
+            "explanation": "Guterres took office in January 2017."
+        },
+        {
+            "id": 68,
+            "category": "World Affairs",
+            "difficulty": "Easy",
+            "question": "Which country is the world's largest democracy by population?",
+            "options": [
+                "USA",
+                "Indonesia",
+                "India",
+                "Brazil"
+            ],
+            "correctAnswer": "India",
+            "explanation": "India is the most populous democracy."
+        },
+        {
+            "id": 69,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "What does OPEC stand for?",
+            "options": [
+                "Organization of the Petroleum Exporting Countries",
+                "Oil Producing and Exporting Countries",
+                "Organization for Petroleum Economic Council",
+                "Oil Prices Export Committee"
+            ],
+            "correctAnswer": "Organization of the Petroleum Exporting Countries",
+            "explanation": "OPEC was founded in 1960 in Baghdad."
+        },
+        {
+            "id": 70,
+            "category": "World Affairs",
+            "difficulty": "Medium",
+            "question": "Where is the SAARC headquarters?",
+            "options": [
+                "New Delhi",
+                "Islamabad",
+                "Kathmandu",
+                "Dhaka"
+            ],
+            "correctAnswer": "Kathmandu",
+            "explanation": "SAARC HQ is in Kathmandu, Nepal."
+        },
+        {
+            "id": 71,
+            "category": "Literature",
+            "difficulty": "Easy",
+            "question": "Who wrote 'Romeo and Juliet'?",
+            "options": [
+                "Charles Dickens",
+                "William Shakespeare",
+                "Jane Austen",
+                "Mark Twain"
+            ],
+            "correctAnswer": "William Shakespeare",
+            "explanation": "Written in the 1590s."
+        },
+        {
+            "id": 72,
+            "category": "Literature",
+            "difficulty": "Medium",
+            "question": "Who wrote 'War and Peace'?",
+            "options": [
+                "Fyodor Dostoevsky",
+                "Leo Tolstoy",
+                "Anton Chekhov",
+                "Ivan Turgenev"
+            ],
+            "correctAnswer": "Leo Tolstoy",
+            "explanation": "Published 1865–1869."
+        },
+        {
+            "id": 73,
+            "category": "Literature",
+            "difficulty": "Medium",
+            "question": "Who wrote '1984'?",
+            "options": [
+                "Aldous Huxley",
+                "George Orwell",
+                "Ray Bradbury",
+                "H.G. Wells"
+            ],
+            "correctAnswer": "George Orwell",
+            "explanation": "Published in 1949."
+        },
+        {
+            "id": 74,
+            "category": "Literature",
+            "difficulty": "Hard",
+            "question": "Which is the longest epic poem ever written?",
+            "options": [
+                "Iliad",
+                "Odyssey",
+                "Mahabharata",
+                "Aeneid"
+            ],
+            "correctAnswer": "Mahabharata",
+            "explanation": "Roughly 1.8 million words."
+        },
+        {
+            "id": 75,
+            "category": "Literature",
+            "difficulty": "Easy",
+            "question": "Who wrote 'Pride and Prejudice'?",
+            "options": [
+                "Charlotte Brontë",
+                "Emily Brontë",
+                "Jane Austen",
+                "George Eliot"
+            ],
+            "correctAnswer": "Jane Austen",
+            "explanation": "Published in 1813."
+        },
+        {
+            "id": 76,
+            "category": "Literature",
+            "difficulty": "Easy",
+            "question": "Who wrote 'Hamlet'?",
+            "options": [
+                "Christopher Marlowe",
+                "Ben Jonson",
+                "William Shakespeare",
+                "John Milton"
+            ],
+            "correctAnswer": "William Shakespeare",
+            "explanation": "Believed written around 1600."
+        },
+        {
+            "id": 77,
+            "category": "Literature",
+            "difficulty": "Medium",
+            "question": "Who is the attributed author of the 'Odyssey'?",
+            "options": [
+                "Homer",
+                "Virgil",
+                "Sophocles",
+                "Euripides"
+            ],
+            "correctAnswer": "Homer",
+            "explanation": "The Odyssey is attributed to Homer."
+        },
+        {
+            "id": 78,
+            "category": "Literature",
+            "difficulty": "Medium",
+            "question": "Who wrote 'The Old Man and the Sea'?",
+            "options": [
+                "Ernest Hemingway",
+                "F. Scott Fitzgerald",
+                "John Steinbeck",
+                "William Faulkner"
+            ],
+            "correctAnswer": "Ernest Hemingway",
+            "explanation": "It won him the Nobel Prize in 1954."
+        },
+        {
+            "id": 79,
+            "category": "Literature",
+            "difficulty": "Hard",
+            "question": "Who won the first Nobel Prize in Literature (1901)?",
+            "options": [
+                "Rabindranath Tagore",
+                "Sully Prudhomme",
+                "Rudyard Kipling",
+                "Leo Tolstoy"
+            ],
+            "correctAnswer": "Sully Prudhomme",
+            "explanation": "The French poet won the first Literature Nobel."
+        },
+        {
+            "id": 80,
+            "category": "Literature",
+            "difficulty": "Easy",
+            "question": "Who wrote 'The Jungle Book'?",
+            "options": [
+                "Rudyard Kipling",
+                "Lewis Carroll",
+                "Roald Dahl",
+                "A.A. Milne"
+            ],
+            "correctAnswer": "Rudyard Kipling",
+            "explanation": "Published in 1894."
+        },
+        {
+            "id": 81,
+            "category": "Entertainment",
+            "difficulty": "Easy",
+            "question": "Who directed the movie 'Titanic'?",
+            "options": [
+                "Steven Spielberg",
+                "James Cameron",
+                "Christopher Nolan",
+                "Ridley Scott"
+            ],
+            "correctAnswer": "James Cameron",
+            "explanation": "Released in 1997."
+        },
+        {
+            "id": 82,
+            "category": "Entertainment",
+            "difficulty": "Easy",
+            "question": "Who created the Star Wars franchise?",
+            "options": [
+                "J.J. Abrams",
+                "George Lucas",
+                "Steven Spielberg",
+                "George R.R. Martin"
+            ],
+            "correctAnswer": "George Lucas",
+            "explanation": "The first film released in 1977."
+        },
+        {
+            "id": 83,
+            "category": "Entertainment",
+            "difficulty": "Easy",
+            "question": "Who played Iron Man in the MCU?",
+            "options": [
+                "Chris Evans",
+                "Robert Downey Jr.",
+                "Chris Hemsworth",
+                "Mark Ruffalo"
+            ],
+            "correctAnswer": "Robert Downey Jr.",
+            "explanation": "He played Tony Stark from 2008 to 2019."
+        },
+        {
+            "id": 84,
+            "category": "Entertainment",
+            "difficulty": "Medium",
+            "question": "Who hands out the Oscars?",
+            "options": [
+                "The Academy (AMPAS)",
+                "Golden Globes Committee",
+                "BAFTA",
+                "Cannes Jury"
+            ],
+            "correctAnswer": "The Academy (AMPAS)",
+            "explanation": "The Academy of Motion Picture Arts and Sciences."
+        },
+        {
+            "id": 85,
+            "category": "Entertainment",
+            "difficulty": "Medium",
+            "question": "Who directed 'Inception'?",
+            "options": [
+                "Christopher Nolan",
+                "Denis Villeneuve",
+                "David Fincher",
+                "Martin Scorsese"
+            ],
+            "correctAnswer": "Christopher Nolan",
+            "explanation": "Released in 2010."
+        },
+        {
+            "id": 86,
+            "category": "Entertainment",
+            "difficulty": "Medium",
+            "question": "Who starred as Vito Corleone in 'The Godfather'?",
+            "options": [
+                "Al Pacino",
+                "Marlon Brando",
+                "Robert De Niro",
+                "James Caan"
+            ],
+            "correctAnswer": "Marlon Brando",
+            "explanation": "Brando won an Oscar for the role."
+        },
+        {
+            "id": 87,
+            "category": "Entertainment",
+            "difficulty": "Medium",
+            "question": "What was Disney's first full-length animated feature?",
+            "options": [
+                "Bambi",
+                "Pinocchio",
+                "Snow White",
+                "Cinderella"
+            ],
+            "correctAnswer": "Snow White",
+            "explanation": "Snow White (1937) was the first."
+        },
+        {
+            "id": 88,
+            "category": "Entertainment",
+            "difficulty": "Easy",
+            "question": "Who was Queen's lead singer?",
+            "options": [
+                "Freddie Mercury",
+                "Robert Plant",
+                "Mick Jagger",
+                "David Bowie"
+            ],
+            "correctAnswer": "Freddie Mercury",
+            "explanation": "Freddie Mercury fronted Queen from 1970 to 1991."
+        },
+        {
+            "id": 89,
+            "category": "Entertainment",
+            "difficulty": "Easy",
+            "question": "The Beatles formed in which city?",
+            "options": [
+                "London",
+                "Manchester",
+                "Liverpool",
+                "Birmingham"
+            ],
+            "correctAnswer": "Liverpool",
+            "explanation": "The band formed in Liverpool in 1960."
+        },
+        {
+            "id": 90,
+            "category": "Entertainment",
+            "difficulty": "Medium",
+            "question": "Which is the highest-grossing film of all time (unadjusted)?",
+            "options": [
+                "Avengers: Endgame",
+                "Titanic",
+                "Avatar",
+                "Star Wars: The Force Awakens"
+            ],
+            "correctAnswer": "Avatar",
+            "explanation": "Avatar (2009) holds the record."
+        },
+        {
+            "id": 91,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is the capital of Nepal?",
+            "options": [
+                "Pokhara",
+                "Kathmandu",
+                "Bhaktapur",
+                "Lalitpur"
+            ],
+            "correctAnswer": "Kathmandu",
+            "explanation": "Kathmandu is Nepal's capital."
+        },
+        {
+            "id": 92,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is Nepal's currency?",
+            "options": [
+                "Rupiah",
+                "Rupee",
+                "Taka",
+                "Kyat"
+            ],
+            "correctAnswer": "Rupee",
+            "explanation": "The Nepalese rupee (NPR)."
+        },
+        {
+            "id": 93,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "Which world's highest mountain is in Nepal?",
+            "options": [
+                "K2",
+                "Everest",
+                "Lhotse",
+                "Makalu"
+            ],
+            "correctAnswer": "Everest",
+            "explanation": "Sagarmatha/Mount Everest, 8,848.86 m."
+        },
+        {
+            "id": 94,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Medium",
+            "question": "In which year did Nepal become a republic?",
+            "options": [
+                "2006",
+                "2007",
+                "2008",
+                "2009"
+            ],
+            "correctAnswer": "2008",
+            "explanation": "The monarchy was abolished on May 28, 2008."
+        },
+        {
+            "id": 95,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is the official language of Nepal?",
+            "options": [
+                "Hindi",
+                "Nepali",
+                "Newari",
+                "Maithili"
+            ],
+            "correctAnswer": "Nepali",
+            "explanation": "Nepali is written in the Devanagari script."
+        },
+        {
+            "id": 96,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Medium",
+            "question": "When is Nepali New Year celebrated?",
+            "options": [
+                "Magh 1",
+                "Baisakh 1",
+                "Ashwin 1",
+                "Kartik 1"
+            ],
+            "correctAnswer": "Baisakh 1",
+            "explanation": "Nepali New Year falls in mid-April."
+        },
+        {
+            "id": 97,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "What is Nepal's national animal?",
+            "options": [
+                "Tiger",
+                "Cow",
+                "Elephant",
+                "Rhino"
+            ],
+            "correctAnswer": "Cow",
+            "explanation": "The cow is Nepal's national animal."
+        },
+        {
+            "id": 98,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Medium",
+            "question": "Who unified Nepal into one kingdom?",
+            "options": [
+                "Prithvi Narayan Shah",
+                "Birendra Bir Bikram Shah",
+                "Mahendra Bir Bikram Shah",
+                "Tribhuvan Bir Bikram Shah"
+            ],
+            "correctAnswer": "Prithvi Narayan Shah",
+            "explanation": "He unified Nepal in the 18th century."
+        },
+        {
+            "id": 99,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Medium",
+            "question": "What is unique about Nepal's national flag?",
+            "options": [
+                "It is square",
+                "It has two triangles",
+                "It has three colours",
+                "It has no red"
+            ],
+            "correctAnswer": "It has two triangles",
+            "explanation": "Nepal has the only non-rectangular national flag."
+        },
+        {
+            "id": 100,
+            "category": "Nepal General Knowledge",
+            "difficulty": "Easy",
+            "question": "In which district was Gautam Buddha born?",
+            "options": [
+                "Kathmandu",
+                "Lumbini",
+                "Pokhara",
+                "Chitwan"
+            ],
+            "correctAnswer": "Lumbini",
+            "explanation": "Siddhartha Gautama was born in Lumbini around 563 BCE."
+        },
+        {
+            "id": 101,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "Which city hosted the 2022 Winter Olympics?",
+            "options": [
+                "Beijing",
+                "Pyeongchang",
+                "Sochi",
+                "Tokyo"
+            ],
+            "correctAnswer": "Beijing",
+            "explanation": "Beijing 2022 Winter Olympics."
+        },
+        {
+            "id": 102,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "Which country hosted the 2023 Cricket World Cup?",
+            "options": [
+                "Australia",
+                "England",
+                "India",
+                "South Africa"
+            ],
+            "correctAnswer": "India",
+            "explanation": "India hosted the 2023 men's Cricket World Cup."
+        },
+        {
+            "id": 103,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "Which country's Chandrayaan-3 landed near the Moon's south pole in 2023?",
+            "options": [
+                "China",
+                "USA",
+                "India",
+                "Russia"
+            ],
+            "correctAnswer": "India",
+            "explanation": "ISRO's Chandrayaan-3 landed on August 23, 2023."
+        },
+        {
+            "id": 104,
+            "category": "Current Affairs",
+            "difficulty": "Easy",
+            "question": "Which company created ChatGPT?",
+            "options": [
+                "Google",
+                "OpenAI",
+                "Microsoft",
+                "Meta"
+            ],
+            "correctAnswer": "OpenAI",
+            "explanation": "OpenAI released ChatGPT in November 2022."
+        },
+        {
+            "id": 105,
+            "category": "Current Affairs",
+            "difficulty": "Easy",
+            "question": "Which city hosted the 2024 Summer Olympics?",
+            "options": [
+                "Tokyo",
+                "Paris",
+                "Los Angeles",
+                "London"
+            ],
+            "correctAnswer": "Paris",
+            "explanation": "Paris hosted the 2024 Summer Olympics."
+        },
+        {
+            "id": 106,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "Who became the first female US Vice President?",
+            "options": [
+                "Hillary Clinton",
+                "Kamala Harris",
+                "Nancy Pelosi",
+                "Elizabeth Warren"
+            ],
+            "correctAnswer": "Kamala Harris",
+            "explanation": "Harris took office in January 2021."
+        },
+        {
+            "id": 107,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "Which city hosted the 2020 Summer Olympics (held in 2021)?",
+            "options": [
+                "Tokyo",
+                "Rio",
+                "Beijing",
+                "Paris"
+            ],
+            "correctAnswer": "Tokyo",
+            "explanation": "Tokyo 2020 was delayed to 2021 due to COVID-19."
+        },
+        {
+            "id": 108,
+            "category": "Current Affairs",
+            "difficulty": "Medium",
+            "question": "In 2023, which country overtook China as the world's most populous?",
+            "options": [
+                "USA",
+                "Indonesia",
+                "India",
+                "Pakistan"
+            ],
+            "correctAnswer": "India",
+            "explanation": "The UN confirmed this in April 2023."
+        },
+        {
+            "id": 109,
+            "category": "Current Affairs",
+            "difficulty": "Easy",
+            "question": "Twitter was renamed to what in 2023?",
+            "options": [
+                "Threads",
+                "X",
+                "Blue",
+                "Mastodon"
+            ],
+            "correctAnswer": "X",
+            "explanation": "Elon Musk renamed Twitter to X in July 2023."
+        },
+        {
+            "id": 110,
+            "category": "Current Affairs",
+            "difficulty": "Hard",
+            "question": "Who won the 2023 Nobel Peace Prize?",
+            "options": [
+                "Narges Mohammadi",
+                "Maria Ressa",
+                "Dmitry Muratov",
+                "Abiy Ahmed"
+            ],
+            "correctAnswer": "Narges Mohammadi",
+            "explanation": "The Iranian activist won for her work on women's rights."
+        }
+    ]
+}

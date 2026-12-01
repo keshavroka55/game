@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Map next/font CSS variables onto Tailwind tokens (v4 "inline" theme) */
+@theme inline {
+  --font-sans: var(--font-fredoka), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-rope-red:  #e63946;
+  --color-rope-blue: #2563eb;
+  --color-sky:       #a8dadc;
+  --color-sand:      #fef9e7;
+  --color-grass:     #7cb342;
+}
+
+html, body { height: 100%; }
+body { overflow-x: hidden; }
